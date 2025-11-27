@@ -1,0 +1,48 @@
+/* Ensure cards are responsive and content doesn't overflow */
+
+/* Grid item: allow it to grow and wrap nicely on very small screens */
+.slds-col {
+    min-width: 220px; /* prevent cards from getting too narrow */
+}
+
+/* Box styling for consistency and to handle overflow */
+.slds-box {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden; /* contain any accidental overflow */
+}
+
+/* Lead Source label: truncate long source names with ellipsis */
+.slds-text-heading_small {
+    max-width: 100%;
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Currency number: allow wrapping and scaling on small screens */
+.slds-text-heading_medium {
+    word-wrap: break-word;
+    word-break: break-word;
+    overflow-wrap: anywhere; /* modern browsers */
+    line-height: 1.1;
+}
+
+/* Make numbers responsive: scale down on very small viewports */
+@media (max-width: 480px) {
+    .slds-text-heading_medium {
+        font-size: 1rem; /* reduce from default to keep inside card */
+    }
+    .slds-box {
+        padding: 0.75rem;
+    }
+}
+
+/* Slightly tighter spacing to reduce overflow risk */
+.slds-m-top_small,
+.slds-m-top_xx-small {
+    margin-top: 0.25rem;
+}

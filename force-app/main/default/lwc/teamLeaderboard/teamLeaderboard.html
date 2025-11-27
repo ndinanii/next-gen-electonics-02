@@ -1,0 +1,41 @@
+<template>
+    <lightning-card title="Weekly Team Activity" icon-name="standard:team_member">
+        <div class="slds-p-horizontal_medium">
+            <template if:true={teamData.data}>
+                <ul class="slds-has-dividers_bottom-space">
+                    <template for:each={teamData.data} for:item="user">
+                        <li key={user.name} class="slds-item">
+                            <div class="slds-grid slds-wrap slds-grid_vertical-align-center">
+                                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                                    <div class="slds-media slds-media_center">
+                                        <div class="slds-media__figure">
+                                            <lightning-icon icon-name="standard:user" size="small"></lightning-icon>
+                                        </div>
+                                        <div class="slds-media__body">
+                                            <h3 class="slds-text-heading_small">{user.name}</h3>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-m-top_small slds-medium-m-top_none">
+                                    <div class="slds-grid slds-grid_align-end">
+                                        <div class="slds-badge slds-theme_success slds-m-right_small">
+                                            Calls: {user.calls}
+                                        </div>
+                                        <div class="slds-badge slds-theme_info">
+                                            Emails: {user.emails}
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                    </template>
+                </ul>
+            </template>
+            <template if:false={hasData}>
+                <div class="slds-p-around_medium slds-text-align_center">
+                    No activity logged this week.
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>
