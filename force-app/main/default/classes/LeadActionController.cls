@@ -15,8 +15,12 @@ public with sharing class LeadActionController {
     public static String convertLead(Id leadId) {
         Database.LeadConvert lc = new Database.LeadConvert();
         lc.setLeadId(leadId);
-        lc.setConvertedStatus('Qualified'); // Ensure this matches your Org's converted status
         
+        // Dynamically find the correct "Converted" status
+        LeadStatus convertStatus = [SELECT MasterLabel FROM LeadStatus WHERE IsConverted=true LIMIT 1];
+        lc.setConvertedStatus(convertStatus.MasterLabel);
+        
+
         try {
             Database.LeadConvertResult lcr = Database.convertLead(lc);
             return lcr.isSuccess() ? 'Success' : 'Error';

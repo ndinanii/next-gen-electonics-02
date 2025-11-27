@@ -20,7 +20,7 @@
                                 <p><strong>Interest:</strong> {lead.Product_Interest__c}</p>
                                 <div class="slds-m-top_small">
                                     <lightning-button-group>
-                                        <lightning-button label="Log Call" icon-name="utility:call" size="small"></lightning-button>
+                                        <lightning-button label="Log Call" icon-name="utility:call" size="small" onclick={handleLogCall} data-id={lead.Id}></lightning-button>
                                         <lightning-button label="Quick Convert" variant="brand" onclick={handleConvert} data-id={lead.Id} size="small"></lightning-button>
                                     </lightning-button-group>
                                 </div>
