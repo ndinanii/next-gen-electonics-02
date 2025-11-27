@@ -1,0 +1,6 @@
+FirstName,LastName,Company,Email,Phone,LeadSource,Product_Interest__c,Budget_Confirmed__c,Test_Case
+Liam,Anderson,Apex Systems Inc,liam.anderson@techsolutions.com,(575) 752-7589,Web,Circuit Boards,TRUE,Flow Trigger/Good Data
+Nina,Rodriguez,Data Leakage Co,,,Trade Show,Components,FALSE,Validation Rule 1 Failure (Contact)
+Liam,Anderson,Apex Systems Inc,liam.anderson@techsolutions.com,(398) 464-2001,Cold Call,Components,TRUE,Duplicate Rule Failure
+Chloe,Hayes,Summit Generators,chloe.hayes@ngelectronics.net,(211) 693-3110,Partner Referral,Generators,TRUE,Standard Good Lead
+Ethan,Chen,Circuit Dynamics,ethan.chen@ngelectronics.net,(883) 266-5066,Web,Circuit Boards,FALSE,Conversion Gate Test
