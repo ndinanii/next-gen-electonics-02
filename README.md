@@ -33,6 +33,8 @@ I designed a logic flow where:
 2.  **Bulk Imports/Cold Lists** (Low Velocity) → Trigger "Standard" tasks to prevent burnout.
 3.  **Duplicates** → Are blocked at the gate to preserve the sanctity of the database.
 
+The orchestration is handled by the custom **Flow: `New_Lead_Follow_Up_Automation`**. This declarative “traffic cop” evaluates each new Lead’s origin and automatically creates either a High-Priority task (for web leads) or a Standard task (for bulk imports), ensuring reps focus on the hottest prospects first while preventing task overload.
+
 
 ---
 
